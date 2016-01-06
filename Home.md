@@ -1,4 +1,4 @@
-Welcome to the soen341 wiki!
+Welcome to the _________ wiki!
 
 # Team Members
 - Robert McAuley
@@ -6,9 +6,8 @@ Welcome to the soen341 wiki!
 - Harrison Andriamanantena
 - Joshua Chan-Fee
 - Darrel-Day Guerrero
-...
 
 # Messaging
-We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with soen341.vuwall.com as our domain.
+We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.vuwall.com** as our domain.
 
 
