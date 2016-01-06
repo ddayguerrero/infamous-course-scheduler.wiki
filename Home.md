@@ -1,2 +1,14 @@
 Welcome to the soen341 wiki!
 
+# Team Members
+- Robert McAuley
+- David Dubé
+- Harrison Andriamanantena
+- Joshua Chan-Fee
+- Darrel-Day Guerrero
+...
+
+# Messaging
+We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with soen341.vuwall.com as our domain.
+
+
