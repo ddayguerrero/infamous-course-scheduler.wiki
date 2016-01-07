@@ -5,6 +5,7 @@ Welcome to the _________ wiki!
 - David Dubé
 - Harrison Andriamanantena
 - Joshua Chan-Fee
+- Philippe Kuret
 - Darrel-Day Guerrero
 
 # Messaging
