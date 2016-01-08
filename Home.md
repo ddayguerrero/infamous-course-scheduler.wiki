@@ -32,7 +32,7 @@ Welcome to the SOEN 341 project wiki!
 * [emacs] - If interested, ask Darrel for setup
 
 # Messaging
-We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of available [clients](https://slack.com/downloads).
+We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of the available [clients](https://slack.com/downloads).
 
 # Team Meeting Logs
 During every meeting, we should complete a team meeting log with the following format:
