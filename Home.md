@@ -1,6 +1,9 @@
 Welcome to the SOEN 341 project wiki!
 
-## Team Members
+## Information
+- Deliverable 0 is due on **Wednesday, January 13th, 2016**
+
+### Team Members
 - Robert McAuley - mcauley.robert@live.com
 - David Dubé - daviddube91@hotmail.com
 - Harrison Andriamanantena - harrison.a101@hotmail.com
@@ -12,7 +15,7 @@ Welcome to the SOEN 341 project wiki!
 - Ali Douch - alidouch@hotmail.com
 - Darrel-Day Guerrero - ddayy.guerrero@hotmail.com
 
-# Messaging
+### Messaging
 We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of the available [clients](https://slack.com/downloads).
 
 
