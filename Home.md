@@ -6,6 +6,10 @@ Welcome to the _________ wiki!
 - Harrison Andriamanantena
 - Joshua Chan-Fee
 - Philippe Kuret
+- Ioan
+- Ali
+- George
+- Simeon
 - Darrel-Day Guerrero
 
 # Messaging
