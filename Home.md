@@ -15,8 +15,24 @@ Welcome to the SOEN 341 project wiki!
 # Messaging
 We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.vuwall.com** as our domain. You may download any of available [clients](https://slack.com/downloads).
 
+# Technologies & Required Software
+### Tools
+[Git](https://git-scm.com/downloads)
+[Slack](https://slack.com/downloads)
+### Programming Languages (Subject to change)
+[Python](https://www.python.org/downloads/) - Backend
+[MySQL] - Database, backend
+[HTML] - Frontend
+[CSS] - Frontend
+[JavaScript] - Frontend
+### Code Editors, IDE 
+[PyCharm](https://www.jetbrains.com/pycharm-edu/?gclid=CMvOzuumm8oCFQ8zaQodZxwJWg&gclsrc=aw.ds) - Free for Students
+[SublimeText] - Setup required for Python
+[Notepad++] - Setup required for Python
+[emacs] - If interested, ask Darrel for setup
+
 # Team Meeting Logs (Suggestion)
-During every meeting, we should complete a team meeting log with the following information:
+During every meeting, we should complete a team meeting log with the following format:
 
 * Date
 * Present members
