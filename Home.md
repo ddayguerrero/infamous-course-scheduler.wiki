@@ -1,16 +1,16 @@
 Welcome to the SOEN 341 project wiki!
 
 # Team Members
-- Robert McAuley
-- David Dubé
-- Harrison Andriamanantena
-- Joshua Chan-Fee
-- Philippe Kuret
-- Ioan Cioco
-- George Kolampas
-- Simeon
-- Ali
-- Darrel-Day Guerrero
+- Robert McAuley - mcauley.robert@live.com
+- David Dubé - daviddube91@hotmail.com
+- Harrison Andriamanantena - harrison.a101@hotmail.com
+- Joshua Chan-Fee - joshuachanfee@gmail.com
+- Philippe Kuret - philippekuret@gmail.com
+- Ioan Cioca - ioancioca@yahoo.ca
+- George Kolampas - gkolampas@gmail.com
+- Simeon Cvetkovic - bitugos@gmail.com
+- Ali Douch - alidouch@hotmail.com
+- Darrel-Day Guerrero - ddayy.guerrero@hotmail.com
 
 # Messaging
 We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.vuwall.com** as our domain. You may download any of available [clients](https://slack.com/downloads).
