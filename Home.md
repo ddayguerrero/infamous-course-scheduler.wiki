@@ -1,4 +1,4 @@
-Welcome to the _________ wiki!
+Welcome to the SOEN 341 project wiki!
 
 # Team Members
 - Robert McAuley
@@ -6,9 +6,9 @@ Welcome to the _________ wiki!
 - Harrison Andriamanantena
 - Joshua Chan-Fee
 - Philippe Kuret
-- Ioan
+- Ioan Cioco
 - Ali
-- George
+- George Kolampas
 - Simeon
 - Darrel-Day Guerrero
 
