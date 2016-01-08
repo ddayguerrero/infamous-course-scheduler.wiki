@@ -3,7 +3,7 @@
 ## Information
 - Deliverable 0 is due on **Wednesday, January 13th, 2016**
 
-### Team Members
+### Team Directory
 - Robert McAuley - mcauley.robert@live.com
 - David Dubé - daviddube91@hotmail.com
 - Harrison Andriamanantena - harrison.a101@hotmail.com
