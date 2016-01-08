@@ -7,9 +7,9 @@ Welcome to the SOEN 341 project wiki!
 - Joshua Chan-Fee
 - Philippe Kuret
 - Ioan Cioco
-- Ali
 - George Kolampas
 - Simeon
+- Ali
 - Darrel-Day Guerrero
 
 # Messaging
