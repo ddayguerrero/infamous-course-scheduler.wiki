@@ -1,4 +1,4 @@
-Welcome to the SOEN 341 project wiki!
+# Welcome to the SOEN 341 project wiki!
 
 ## Information
 - Deliverable 0 is due on **Wednesday, January 13th, 2016**
