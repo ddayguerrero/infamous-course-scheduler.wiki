@@ -2,6 +2,9 @@
 
 ## Information
 - Deliverable 0 is due on **Wednesday, January 13th, 2016**
+   - ~~Team Members~~
+   - Finalized Domain Model Diagram
+
 
 ### Team Directory
 - Robert McAuley - mcauley.robert@live.com
