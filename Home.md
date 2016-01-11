@@ -21,7 +21,9 @@
 ### Messaging
 We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of the available [clients](https://slack.com/downloads).
 
-
+### Flask Tutorial
+Here's an excellent Flask tutorial:
+http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world/page/5
 
 
 
