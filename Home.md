@@ -8,6 +8,28 @@
    - System Name
    - Brief description of the system (see Dropbox)
 
+## Git
+- When you take a task, please create a new branch. The branch name should **always** start with a **verb**. For instance, if my task is to create the Student model, then my branch should be called "CreateStudentClass" or "ImplementStudentModel" (notice the lack of whitespace). When you are finished, merge the branch into our main branch (to be determined soon).
+
+        git checkout -b "CreateStudentClass"
+ 
+- Each commit inside a branch should always begin with a verb (use present tense). Assuming that I am working in the CreateStudentClass branch, a commit may look like:
+
+        git commit -m "Create student constructor" 
+
+- Of course, you may also have commits that fix defects or modifies the logic. In those cases, simply explain it in your commit message. For example:
+
+        git commit -m "Fix student constructor; replace student ID type from double to int"
+
+If you are uncertain, please ask someone. Finally, don't forget to **fetch/pull** and **push** regularly!
+
+### Messaging
+We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of the available [clients](https://slack.com/downloads).
+
+### Flask Tutorial
+For starters, here is an excellent Flask tutorial:
+http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world/page/5
+
 ### Team Directory
 - Robert McAuley - mcauley.robert@live.com
 - David Dubé - daviddube91@hotmail.com
@@ -19,26 +41,5 @@
 - Simeon Cvetkovic - bitugos@gmail.com
 - Ali Douch - alidouch@hotmail.com
 - Darrel-Day Guerrero - ddayy.guerrero@hotmail.com
-
-### Git
-- When you take a task, please create a new branch. The branch name should **always** start with a verb. For instance, if my task is to create the Student model, then my branch should be called "CreateStudentClass" or "ImplementStudentModel" (notice the lack of whitespace). When you are finished, merge the branch into our main branch (to be determined soon).
-
-        git checkout -b "CreateStudentClass"
- 
-- Each commit inside a branch should also always begin with a verb (use present tense). Assuming I am working in the CreateStudentClass branch, a commit may be:
-
-        git commit -m "Create student constructor" 
-
-Of course, you may also have commits where you fix things. In those cases, simply explain it in your commit message. For example:
-
-        git commit -m "Fix student constructor; replace student ID type from double to int"
-
-### Messaging
-We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of the available [clients](https://slack.com/downloads).
-
-### Flask Tutorial
-For starters, here is an excellent Flask tutorial:
-http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world/page/5
-
 
 
