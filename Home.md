@@ -3,10 +3,10 @@
 ## Information
 - Deliverable 0 is due on **Wednesday, January 13th, 2016**
    - ~~Team Members~~
-   - Domain Model diagram and a brief description (see Dropbox)
-   - Team Name
-   - System Name
-   - Brief description of the system (see Dropbox)
+   - ~~Domain Model diagram and a brief description (see Dropbox)~~
+   - ~~Team Name~~
+   - ~~System Name~~
+   - ~~Brief description of the system (see Dropbox)~~
 
 ## Git
 - When you take a task, please create a new branch. The branch name should **always** start with a **verb**. For instance, if my task is to create the Student model, then my branch should be called "CreateStudentClass" or "ImplementStudentModel" (notice the lack of whitespace). When you are finished, merge the branch into our main branch (to be determined soon).
