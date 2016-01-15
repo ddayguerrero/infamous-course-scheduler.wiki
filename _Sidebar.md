@@ -5,3 +5,4 @@
 * [Slack chatroom](https://soen341.slack.com/messages/general)
 * [ArgoUML Software](http://argouml.tigris.org/)
 * [Bootstrap (HTML & CSS)] (http://getbootstrap.com/getting-started/)
+* [Mini Flask Tutorial] (https://www.youtube.com/watch?v=nFQpBBF5Lf0)
