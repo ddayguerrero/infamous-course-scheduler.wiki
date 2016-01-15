@@ -42,6 +42,9 @@
 
 If you are uncertain, please ask someone. Finally, don't forget to **fetch/pull** and **push** regularly!
 
+- To add to the development branch, create a new branch locally called "development" (git checkout -b development). Whenever you have a task to do, branch your new task off the development branch instead of master.
+
+
 ### Messaging
 We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with **soen341.slack.com** as our domain. You may download any of the available [clients](https://slack.com/downloads).
 
