@@ -11,6 +11,8 @@
         - Solution Sketch
         - Plan
         - Prototyping
+    - Notes:
+        - Use Case Briefs
 
 - ~~Deliverable 0 is due on **Wednesday, January 13th, 2016**~~
    - ~~Team Members~~
