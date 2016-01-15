@@ -8,6 +8,10 @@
    - ~~System Name~~
    - ~~Brief description of the system (see Dropbox)~~
 
+- Feedback:
+   - Team name and members on cover page
+   - Diagrams should be created with ArgoUML
+   - Bullet point description of entities
 
 ## Git
 - When you take a task, please create a new branch. The branch name should **always** start with a **verb**. For instance, if my task is to create the Student model, then my branch should be called "CreateStudentClass" or "ImplementStudentModel" (notice the lack of whitespace). When you are finished, merge the branch into our main branch (to be determined soon).
