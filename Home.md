@@ -13,6 +13,7 @@
         - Prototyping
     - Notes:
         - Use Case Briefs
+        - Extras give us extra points
 
 - ~~Deliverable 0 is due on **Wednesday, January 13th, 2016**~~
    - ~~Team Members~~
