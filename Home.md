@@ -42,7 +42,10 @@
 
 If you are uncertain, please ask someone. Finally, don't forget to **fetch/pull** and **push** regularly!
 
-- To add to the development branch, create a new branch locally called "development" (git checkout -b development). Whenever you have a task to do, branch your new task off the development branch instead of master.
+To add to the development branch: 
+- create a new branch locally called "development" (git checkout -b development). 
+- Whenever you have a task to do, branch your new task off the development branch instead of master.
+- To get the changes that are already on development, navigate to your development branch and use git pull origin development
 
 
 ### Messaging
