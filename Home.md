@@ -1,7 +1,18 @@
 # Welcome to the SOEN 341 project wiki!
 
 ## Information
-- Deliverable 0 is due on **Wednesday, January 13th, 2016**
+- Deliverable 1 is due on **Thursday, February 10th, 2016**
+   - Requirements, Scope, and Plan (See Dropbox):
+        - Presentation
+        - Project Description
+        - Goals and Constraints
+        - Resource Evaluation
+        - Scoping
+        - Solution Sketch
+        - Plan
+        - Prototyping
+
+- ~~Deliverable 0 is due on **Wednesday, January 13th, 2016**~~
    - ~~Team Members~~
    - ~~Domain Model diagram and a brief description (see Dropbox)~~
    - ~~Team Name~~
