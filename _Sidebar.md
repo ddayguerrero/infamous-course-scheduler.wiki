@@ -6,3 +6,4 @@
 * [ArgoUML Software](http://argouml.tigris.org/)
 * [Bootstrap (HTML & CSS)] (http://getbootstrap.com/getting-started/)
 * [Mini Flask Tutorial] (https://www.youtube.com/watch?v=nFQpBBF5Lf0)
+* [Flask SQLAlchemy Tutorial] (http://flask-sqlalchemy.pocoo.org/2.1/)
