@@ -55,6 +55,14 @@ We use Slack to communicate, sign up at [Slack](https://slack.com/signin) with *
 For starters, here is an excellent Flask tutorial:
 http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world/page/5
 
+**A brief explanation on how to run the flask application on Windows:**
+- Install Python2.7.11 [download link](https://www.python.org/downloads/)
+- Set your system environment variables: Add C:\Python27\ and C:\Python27\Scripts\ to your PATH variable.
+- Open the command prompt (cmd) and write "pip install Flask". If it doesn't work check your PATH variable again.
+- To run the flask application, open the cmd and write: Python.exe C:\Users\YourUser\Desktop\soen341\run.py
+- It will then say: Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+- Go to that address and voila!
+
 ### Team Directory
 - Robert McAuley - mcauley.robert@live.com
 - David Dubé - daviddube91@hotmail.com
