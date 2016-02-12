@@ -2,23 +2,13 @@
 
 ## Information
 - Deliverable 2 is due on **Thursday, February 10th, 2016**
-   - Requirements, Scope, and Plan (See Dropbox):
-        - Presentation
-        - Project Description
-        - Goals and Constraints
-        - Resource Evaluation
-        - Scoping
-        - Solution Sketch
-        - Plan
-        - Prototyping
-    - Notes:
-        - Use Case Briefs
-        - Extras give us extra points
-
-- Feedback:
-   - a
-   - b
-   - c
+   - TBD
+   - Notes (bonus points):
+        - Add Balsamiq User Interface wireframe pictures (https://balsamiq.com/)
+   - Feedback:
+     - a
+     - b
+     - c
 
 - ~~Deliverable 1 is due on **Thursday, February 10th, 2016**~~
    - ~~Requirements, Scope, and Plan (See Dropbox):~~
@@ -41,10 +31,10 @@
    - ~~System Name~~
    - ~~Brief description of the system (see Dropbox)~~
 
-- Feedback:
-   - Team name, project name, and members on cover page
-   - Diagrams should be created with ArgoUML
-   - Bullet point description of domain model entities
+- ~~Feedback:~~
+   - ~~Team name, project name, and members on cover page~~
+   - ~~Diagrams should be created with ArgoUML~~
+   - ~~Bullet point description of domain model entities~~
 
 ## Git
 - When you take a task, please create a new branch. The branch name should **always** start with a **verb**. For instance, if my task is to create the Student model, then my branch should be called "CreateStudentClass" or "ImplementStudentModel" (notice the lack of whitespace). When you are finished, merge the branch into our main branch (to be determined soon).
