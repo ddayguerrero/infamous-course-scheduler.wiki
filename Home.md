@@ -1,7 +1,7 @@
 # Welcome to the SOEN 341 project wiki!
 
 ## Information
-- Deliverable 1 is due on **Thursday, February 10th, 2016**
+- Deliverable 2 is due on **Thursday, February 10th, 2016**
    - Requirements, Scope, and Plan (See Dropbox):
         - Presentation
         - Project Description
@@ -11,6 +11,25 @@
         - Solution Sketch
         - Plan
         - Prototyping
+    - Notes:
+        - Use Case Briefs
+        - Extras give us extra points
+
+- Feedback:
+   - 
+   -
+   -
+
+- ~~Deliverable 1 is due on **Thursday, February 10th, 2016**~~
+   - ~~Requirements, Scope, and Plan (See Dropbox):~~
+        - ~~Presentation~~
+        - ~~Project Description~~
+        - ~~Goals and Constraints~~
+        - ~~Resource Evaluation~~
+        - ~~Scoping~~
+        - ~~Solution Sketch~~
+        - ~~Plan~~
+        - ~~Prototyping~~
     - Notes:
         - Use Case Briefs
         - Extras give us extra points
