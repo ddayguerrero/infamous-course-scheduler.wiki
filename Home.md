@@ -16,9 +16,9 @@
         - Extras give us extra points
 
 - Feedback:
-   - 
-   -
-   -
+   - a
+   - b
+   - c
 
 - ~~Deliverable 1 is due on **Thursday, February 10th, 2016**~~
    - ~~Requirements, Scope, and Plan (See Dropbox):~~
