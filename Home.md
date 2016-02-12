@@ -1,7 +1,7 @@
 # Welcome to the SOEN 341 project wiki!
 
 ## Information
-- Deliverable 2 is due on **Thursday, February 10th, 2016**
+- Deliverable 2 is due on **TBA**
    - TBD
    - Notes (bonus points):
         - Add Balsamiq User Interface wireframe pictures (https://balsamiq.com/)
