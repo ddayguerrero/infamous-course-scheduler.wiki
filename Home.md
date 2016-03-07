@@ -1,7 +1,7 @@
 # Welcome to the SOEN 341 project wiki!
 
 ## Information
-- Deliverable 2 is due on Wednesday, March 16, 2016
+- Deliverable 2 is due on **Wednesday, March 16, 2016**
    - TBD
    - Notes (bonus points):
         - Add Balsamiq User Interface wireframe pictures (https://balsamiq.com/)
@@ -68,7 +68,7 @@ http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world/p
 - Install Python2.7.11 [download link](https://www.python.org/downloads/)
 - Set your system environment variables: Add C:\Python27\ and C:\Python27\Scripts\ to your PATH variable.
 - Open the command prompt (cmd) and write "pip install Flask". If it doesn't work check your PATH variable again.
-- To run the flask application, open the cmd and write: Python.exe C:\Users\YourUser\Desktop\soen341\run.py
+- To run the flask application, open the cmd and write: Python.exe C:\Users\YourUser\Desktop\soen341\run.py <br>(Alternatively, double click or open run.py directly).
 - It will then say: Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 - Go to that address and voila!
 
