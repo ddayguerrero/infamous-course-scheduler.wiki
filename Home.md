@@ -1,14 +1,14 @@
 # Welcome to the SOEN 341 project wiki!
 
 ## Information
-- Deliverable 3 is due on **Wednesday, March 30, 2016**
-   - 1. Testing Report
-       - 1.1 Test Coverage
-       - 1.2 Test Cases
-   - 2. System Delivery
-       - 2.1 Installation Manual
-       - 2.1 User Manual
-   - 3. Final Cost Estimate
+- ~~Deliverable 3 is due on **Wednesday, March 30, 2016**~~
+   - ~~1. Testing Report~~
+       - ~~1.1 Test Coverage~~
+       - ~~1.2 Test Cases~~
+   - ~~2. System Delivery~~
+       - ~~2.1 Installation Manual~~
+       - ~~2.1 User Manual~~
+   - ~~3. Final Cost Estimate~~
    
 - ~~Deliverable 2 is due on **Wednesday, March 23, 2016**~~
    - ~~Notes (bonus points):~~
